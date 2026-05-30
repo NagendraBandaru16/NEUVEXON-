@@ -1,0 +1,216 @@
+2026-05-30 08:29:54,867 [INFO] [MainThread] NEUVEXON logger initialized.
+2026-05-30 08:30:02,442 [INFO] [MainThread] ==========================================
+2026-05-30 08:30:02,442 [INFO] [MainThread] Initializing NEUVEXON Control System...
+2026-05-30 08:30:02,442 [INFO] [MainThread] ==========================================
+2026-05-30 08:30:03,156 [INFO] [MainThread] Desktop Controller successfully initialized.
+2026-05-30 08:30:03,159 [WARNING] [MainThread] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:03,316 [INFO] [MainThread] Speech Recognition Microphone successfully initialized.
+2026-05-30 08:30:03,414 [INFO] [MainThread] GUI Dashboard loaded successfully.
+2026-05-30 08:30:03,417 [WARNING] [Thread-2 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:08,413 [WARNING] [Thread-3 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:13,415 [WARNING] [Thread-4 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:18,425 [WARNING] [Thread-5 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:23,442 [WARNING] [Thread-6 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:28,664 [WARNING] [Thread-7 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:33,663 [WARNING] [Thread-8 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:38,670 [WARNING] [Thread-9 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:43,680 [WARNING] [Thread-10 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:48,694 [WARNING] [Thread-11 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:53,703 [WARNING] [Thread-12 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:30:58,697 [WARNING] [Thread-13 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:03,713 [WARNING] [Thread-14 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:08,714 [WARNING] [Thread-15 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:13,715 [WARNING] [Thread-16 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:18,718 [WARNING] [Thread-17 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:23,724 [WARNING] [Thread-18 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:28,726 [WARNING] [Thread-19 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:33,743 [WARNING] [Thread-20 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:38,748 [WARNING] [Thread-21 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:43,749 [WARNING] [Thread-22 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:48,750 [WARNING] [Thread-23 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:53,761 [WARNING] [Thread-24 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:31:58,776 [WARNING] [Thread-25 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:03,779 [WARNING] [Thread-26 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:08,791 [WARNING] [Thread-27 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:13,781 [WARNING] [Thread-28 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:16,634 [INFO] [MainThread] NEUVEXON logger initialized.
+2026-05-30 08:32:17,209 [INFO] [MainThread] ==========================================
+2026-05-30 08:32:17,210 [INFO] [MainThread] Initializing NEUVEXON Control System...
+2026-05-30 08:32:17,210 [INFO] [MainThread] ==========================================
+2026-05-30 08:32:17,251 [INFO] [MainThread] Desktop Controller successfully initialized.
+2026-05-30 08:32:17,252 [WARNING] [MainThread] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:17,268 [INFO] [MainThread] Speech Recognition Microphone successfully initialized.
+2026-05-30 08:32:17,292 [INFO] [MainThread] GUI Dashboard loaded successfully.
+2026-05-30 08:32:17,293 [WARNING] [Thread-1 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:18,798 [WARNING] [Thread-29 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:22,299 [WARNING] [Thread-2 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:23,798 [WARNING] [Thread-30 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:27,296 [WARNING] [Thread-3 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:28,818 [WARNING] [Thread-31 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:32,311 [WARNING] [Thread-4 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:33,828 [WARNING] [Thread-32 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:37,316 [WARNING] [Thread-5 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:38,827 [WARNING] [Thread-33 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:42,316 [WARNING] [Thread-6 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:43,828 [WARNING] [Thread-34 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:47,326 [WARNING] [Thread-7 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:48,847 [WARNING] [Thread-35 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:52,336 [WARNING] [Thread-8 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:53,861 [WARNING] [Thread-36 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:57,347 [WARNING] [Thread-9 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:32:58,888 [WARNING] [Thread-37 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:02,357 [WARNING] [Thread-10 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:03,886 [WARNING] [Thread-38 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:07,360 [WARNING] [Thread-11 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:08,892 [WARNING] [Thread-39 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:12,376 [WARNING] [Thread-12 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:13,893 [WARNING] [Thread-40 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:17,378 [WARNING] [Thread-13 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:18,906 [WARNING] [Thread-41 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:22,391 [WARNING] [Thread-14 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:23,916 [WARNING] [Thread-42 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:27,393 [WARNING] [Thread-15 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:28,924 [WARNING] [Thread-43 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:32,423 [WARNING] [Thread-16 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:33,944 [WARNING] [Thread-44 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:37,419 [WARNING] [Thread-17 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:38,944 [WARNING] [Thread-45 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:42,427 [WARNING] [Thread-18 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:43,947 [WARNING] [Thread-46 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:46,247 [INFO] [MainThread] Fusion Engine target mode set to: Android
+2026-05-30 08:33:47,427 [WARNING] [Thread-19 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:48,954 [WARNING] [Thread-47 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:49,779 [INFO] [MainThread] Fusion Engine target mode set to: Desktop
+2026-05-30 08:33:50,789 [INFO] [MainThread] Initializing NEUVEXON Engine threads...
+2026-05-30 08:33:50,790 [INFO] [MainThread] Multimodal Fusion Engine thread started.
+2026-05-30 08:33:50,791 [INFO] [MainThread] Fusion Engine target mode set to: Desktop
+2026-05-30 08:33:50,794 [INFO] [MainThread] Calibrating microphone for ambient noise (1 second)...
+2026-05-30 08:33:52,497 [INFO] [MainThread] Microphone calibrated. Energy threshold set to: 45.1
+2026-05-30 08:33:52,498 [INFO] [MainThread] Background voice recognizer thread successfully started.
+2026-05-30 08:33:52,498 [INFO] [MainThread] NEUVEXON System Online.
+2026-05-30 08:33:52,505 [WARNING] [Thread-21 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:52,688 [INFO] [MainThread] Halting NEUVEXON Engine threads...
+2026-05-30 08:33:52,688 [INFO] [MainThread] Stopping background voice recognizer...
+2026-05-30 08:33:52,688 [INFO] [MainThread] Voice recognizer stopped.
+2026-05-30 08:33:52,689 [INFO] [MainThread] Stopping Fusion Engine thread...
+2026-05-30 08:33:52,899 [INFO] [MainThread] Fusion Engine thread stopped.
+2026-05-30 08:33:52,903 [INFO] [MainThread] NEUVEXON System Offline.
+2026-05-30 08:33:53,958 [WARNING] [Thread-48 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:54,939 [INFO] [MainThread] Initializing NEUVEXON Engine threads...
+2026-05-30 08:33:54,941 [INFO] [MainThread] Multimodal Fusion Engine thread started.
+2026-05-30 08:33:54,941 [INFO] [MainThread] Fusion Engine target mode set to: Desktop
+2026-05-30 08:33:54,942 [INFO] [MainThread] Calibrating microphone for ambient noise (1 second)...
+2026-05-30 08:33:56,153 [INFO] [MainThread] Microphone calibrated. Energy threshold set to: 1.0
+2026-05-30 08:33:56,154 [INFO] [MainThread] Background voice recognizer thread successfully started.
+2026-05-30 08:33:56,154 [INFO] [MainThread] NEUVEXON System Online.
+2026-05-30 08:33:57,512 [WARNING] [Thread-23 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:33:58,961 [WARNING] [Thread-49 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:02,531 [WARNING] [Thread-24 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:02,716 [INFO] [MainThread] Fusion Engine target mode set to: Android
+2026-05-30 08:34:03,962 [WARNING] [Thread-50 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:04,090 [INFO] [MainThread] Fusion Engine target mode set to: Desktop
+2026-05-30 08:34:06,510 [INFO] [MainThread] Fusion Engine target mode set to: Android
+2026-05-30 08:34:07,542 [WARNING] [Thread-25 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:07,578 [INFO] [MainThread] Fusion Engine target mode set to: Desktop
+2026-05-30 08:34:08,987 [WARNING] [Thread-51 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:12,545 [WARNING] [Thread-26 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:13,988 [WARNING] [Thread-52 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:17,560 [WARNING] [Thread-27 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:19,002 [WARNING] [Thread-53 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:22,567 [WARNING] [Thread-28 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:24,015 [WARNING] [Thread-54 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:27,575 [WARNING] [Thread-29 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:28,751 [INFO] [MainThread] Fusion Engine target mode set to: Android
+2026-05-30 08:34:29,018 [WARNING] [Thread-55 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:32,579 [WARNING] [Thread-30 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:34,025 [WARNING] [Thread-56 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:37,579 [WARNING] [Thread-31 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:39,039 [WARNING] [Thread-57 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:40,359 [INFO] [MainThread] Halting NEUVEXON Engine threads...
+2026-05-30 08:34:40,360 [INFO] [MainThread] Stopping background voice recognizer...
+2026-05-30 08:34:40,361 [INFO] [MainThread] Voice recognizer stopped.
+2026-05-30 08:34:40,361 [INFO] [MainThread] Stopping Fusion Engine thread...
+2026-05-30 08:34:40,487 [INFO] [MainThread] Fusion Engine thread stopped.
+2026-05-30 08:34:40,488 [INFO] [MainThread] NEUVEXON System Offline.
+2026-05-30 08:34:42,647 [INFO] [MainThread] Closing application window...
+2026-05-30 08:34:42,648 [INFO] [MainThread] Halting NEUVEXON Engine threads...
+2026-05-30 08:34:42,648 [INFO] [MainThread] Voice recognizer stopped.
+2026-05-30 08:34:42,648 [INFO] [MainThread] Stopping Fusion Engine thread...
+2026-05-30 08:34:42,648 [INFO] [MainThread] Fusion Engine thread stopped.
+2026-05-30 08:34:42,648 [INFO] [MainThread] NEUVEXON System Offline.
+2026-05-30 08:34:42,700 [INFO] [MainThread] Application closed successfully.
+2026-05-30 08:34:42,701 [INFO] [MainThread] NEUVEXON system shutdown finalized.
+2026-05-30 08:34:44,042 [WARNING] [Thread-58 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:49,047 [WARNING] [Thread-59 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:54,049 [WARNING] [Thread-60 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:34:59,061 [WARNING] [Thread-61 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:04,089 [WARNING] [Thread-62 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:09,104 [WARNING] [Thread-63 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:14,093 [WARNING] [Thread-64 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:19,092 [WARNING] [Thread-65 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:24,140 [WARNING] [Thread-66 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:29,140 [WARNING] [Thread-67 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:34,142 [WARNING] [Thread-68 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:39,156 [WARNING] [Thread-69 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:44,161 [WARNING] [Thread-70 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:49,167 [WARNING] [Thread-71 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:54,179 [WARNING] [Thread-72 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:35:59,179 [WARNING] [Thread-73 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:04,206 [WARNING] [Thread-74 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:09,209 [WARNING] [Thread-75 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:14,259 [WARNING] [Thread-76 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:19,224 [WARNING] [Thread-77 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:24,231 [WARNING] [Thread-78 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:29,243 [WARNING] [Thread-79 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:34,254 [WARNING] [Thread-80 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:39,252 [WARNING] [Thread-81 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:44,249 [WARNING] [Thread-82 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:49,259 [WARNING] [Thread-83 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:54,275 [WARNING] [Thread-84 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:36:59,276 [WARNING] [Thread-85 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:04,293 [WARNING] [Thread-86 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:09,294 [WARNING] [Thread-87 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:14,296 [WARNING] [Thread-88 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:19,307 [WARNING] [Thread-89 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:24,309 [WARNING] [Thread-90 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:29,318 [WARNING] [Thread-91 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:34,321 [WARNING] [Thread-92 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:39,324 [WARNING] [Thread-93 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:44,339 [WARNING] [Thread-94 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:49,340 [WARNING] [Thread-95 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:54,341 [WARNING] [Thread-96 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:37:59,355 [WARNING] [Thread-97 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:04,358 [WARNING] [Thread-98 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:09,372 [WARNING] [Thread-99 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:14,389 [WARNING] [Thread-100 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:19,405 [WARNING] [Thread-101 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:24,407 [WARNING] [Thread-102 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:29,420 [WARNING] [Thread-103 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:34,423 [WARNING] [Thread-104 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:39,440 [WARNING] [Thread-105 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:44,446 [WARNING] [Thread-106 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:49,454 [WARNING] [Thread-107 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:54,457 [WARNING] [Thread-108 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:38:59,469 [WARNING] [Thread-109 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:39:04,471 [WARNING] [Thread-110 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:39:09,474 [WARNING] [Thread-111 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:39:10,170 [INFO] [MainThread] Fusion Engine target mode set to: Android
+2026-05-30 08:39:14,479 [WARNING] [Thread-112 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:39:15,203 [INFO] [MainThread] Initializing NEUVEXON Engine threads...
+2026-05-30 08:39:15,203 [INFO] [MainThread] Multimodal Fusion Engine thread started.
+2026-05-30 08:39:15,204 [INFO] [MainThread] Fusion Engine target mode set to: Android
+2026-05-30 08:39:15,205 [INFO] [MainThread] Calibrating microphone for ambient noise (1 second)...
+2026-05-30 08:39:16,418 [INFO] [MainThread] Microphone calibrated. Energy threshold set to: 45.1
+2026-05-30 08:39:16,418 [INFO] [MainThread] Background voice recognizer thread successfully started.
+2026-05-30 08:39:16,419 [INFO] [MainThread] NEUVEXON System Online.
+2026-05-30 08:39:19,489 [WARNING] [Thread-114 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:39:24,490 [WARNING] [Thread-115 (check)] ADB executable was not found. Please add adb to your system PATH.
+2026-05-30 08:39:25,997 [INFO] [MainThread] Closing application window...
+2026-05-30 08:39:25,997 [INFO] [MainThread] Halting NEUVEXON Engine threads...
+2026-05-30 08:39:25,997 [INFO] [MainThread] Stopping background voice recognizer...
+2026-05-30 08:39:25,998 [INFO] [MainThread] Voice recognizer stopped.
+2026-05-30 08:39:25,998 [INFO] [MainThread] Stopping Fusion Engine thread...
+2026-05-30 08:39:26,185 [INFO] [MainThread] Fusion Engine thread stopped.
+2026-05-30 08:39:26,188 [INFO] [MainThread] NEUVEXON System Offline.
+2026-05-30 08:39:26,235 [INFO] [MainThread] Application closed successfully.
+2026-05-30 08:39:26,235 [INFO] [MainThread] NEUVEXON system shutdown finalized.
